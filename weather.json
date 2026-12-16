@@ -4,13 +4,13 @@
   "station": "Melbourne (Olympic Park)",
   "station_id": "95936",
   "office": "850 Collins Street, Docklands, Melbourne",
-  "observed_at": "2026-12-16T07:00:00Z",
-  "temperature_c": 24.2,
-  "apparent_temperature_c": 24.8,
-  "wind_direction": "SSW",
+  "observed_at": "2026-12-16T18:00:00Z",
+  "temperature_c": 18.3,
+  "apparent_temperature_c": 17.6,
+  "wind_direction": "NNE",
   "wind_speed_kmh": 7.0,
   "gust_kmh": 13.0,
-  "humidity_pct": 59.0,
+  "humidity_pct": 67.0,
   "rain_since_9am_mm": 0.2,
   "status": "live"
 }
